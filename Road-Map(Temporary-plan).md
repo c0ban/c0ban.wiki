@@ -30,4 +30,4 @@ It is a candidate list to be implemented in 2019, proposed by the community.
 
 ・Discussion of block reward of c0ban.
 
-・Make c0ban service open source more. For example, anyone can use video platform(c0ban.tv) system
+・Make c0ban service open source more. For example, anyone can use video platform([c0ban.tv](https://c0ban.tv)) system
