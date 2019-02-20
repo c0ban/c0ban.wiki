@@ -1,5 +1,7 @@
 It is a candidate list to be implemented in 2019, proposed by the community.
 
+[Forum Link](https://forum.c0ban.co/t/on-future-currency-policy/178/18)
+
 ・Development of c0ban’s original algorithm (c0banhash).
 
 ・Installation a mechanism which hash rate on pool could be distributed.
