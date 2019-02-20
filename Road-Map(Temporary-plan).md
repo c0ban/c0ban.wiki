@@ -6,7 +6,7 @@ It is a candidate list to be implemented in 2019, proposed by the community.
 
 ・Design counter measures on c0ban logic to deal with block withholding attack
 
-・Development of token economy utilizing c0banparty.
+・Development of token economy utilizing [c0banparty](https://wallet.c0banparty.co/).
 
 ・Listing c0ban(RYO) on 10 overseas exchanges.
 
